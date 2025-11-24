@@ -1,0 +1,44 @@
+footer {
+  border-top: solid rgb(238, 230, 230);
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 200px;
+  height: 30vh;
+  align-items: center;
+  margin-left: 50px;
+}
+footer h4 {
+  padding-bottom: 20px;
+}
+footer nav li {
+  list-style: none;
+  color: #2D2D2D;
+  font-weight: 300;
+  padding: 5px;
+}
+
+.pagamento figure {
+  width: 30vw;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.pagamento figure img {
+  width: 50px;
+}
+
+.redes figure {
+  width: 30vw;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+@media (max-width: 768px) {
+  .redes {
+    margin-top: -10%;
+  }
+  .redes figure {
+    width: 50vw;
+  }
+}/*# sourceMappingURL=footer.css.map */

@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins:400,700&display=swap');
+header{
+    //border:solid;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    margin: 20px;
+    margin-bottom: 3rem;
+
+    ul{
+        display:flex;
+        list-style:none;
+        //border:solid;
+        width: 35vw;
+        justify-content: space-around;
+        flex-wrap:wrap;
+    }
+    li{
+        font-family:"Poppins", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+    }
+    #menu{
+        display:none;
+    }
+    @media (max-width: 768px){
+        ul{
+        display:none;
+    
+
+        }
+        #menu{
+            display:block;
+            width: 5%;
+            margin-right:2%;
+            margin-top:5%;
+        }
+        
+    }
+}

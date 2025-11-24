@@ -1,0 +1,65 @@
+@charset "UTF-8";
+section {
+  text-align: center;
+}
+
+.lancamentos {
+  display: flex;
+  justify-content: space-around;
+  height: 65vh;
+  align-items: center;
+  flex-wrap: wrap;
+  /* 🌟 MEDIA QUERY — tudo aqui dentro! */
+}
+.lancamentos figure {
+  display: flex;
+  flex-direction: column;
+  width: 8vw;
+  gap: 10px;
+}
+.lancamentos .modelo {
+  width: clamp(180px, 25vw, 300px);
+  max-width: 100%;
+  height: auto;
+}
+.lancamentos .logica {
+  padding: 20px;
+  width: 30vw;
+  text-align: left;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+.lancamentos .logica .btn {
+  gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px 0;
+}
+.lancamentos .logica button {
+  border-radius: 100%;
+  border: none;
+}
+.lancamentos .logica h4 {
+  padding: 10px 0;
+}
+@media (max-width: 768px) {
+  .lancamentos {
+    flex-direction: center;
+    justify-content: center;
+    height: auto;
+    gap: 20px;
+  }
+  .lancamentos figure {
+    display: none;
+  }
+  .lancamentos .modelo {
+    width: 60vw;
+  }
+  .lancamentos .logica {
+    width: 90vw;
+    text-align: center;
+  }
+  .lancamentos .btn {
+    justify-content: center;
+    align-items: center;
+  }
+}/*# sourceMappingURL=lancamentos.css.map */

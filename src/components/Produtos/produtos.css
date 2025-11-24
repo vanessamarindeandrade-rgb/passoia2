@@ -1,0 +1,15 @@
+.produtos figure {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.produtos figure img {
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .produtos img {
+    width: 40vw;
+  }
+}/*# sourceMappingURL=produtos.css.map */

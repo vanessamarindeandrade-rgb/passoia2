@@ -1,0 +1,13 @@
+.banner{
+
+    img{
+        width:100vw;
+        max-height:800px;
+        @media (max-width: 768px) {
+            max-height: 400px;
+        }
+        @media (max-width: 480px){
+            max-height: 300px;
+        }
+    }
+}
